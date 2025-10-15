@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Lista de Compras Typescript</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Bootstrap CSS -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container mt-5">
+            <h1>Lista de Compras com Typescript</h1>
+
+            <form id="formItem">
+                <div class="form-group">
+                    <label for="item">Item:</label>
+                    <input type="text" class="form-control" id="item" required>
+                </div>
+                <button type="submit" class="btn btn-primary"> Adicionar ao carrinho</button>
+            </form>
+            <ul id="itensList" class="list-group mt-3">
+                <!-- Itens serão adicionados aqui -->
+            </ul>
+        
+        </div>
+        <script src="app.js"></script>
+        
+
+    </body>
+</html>
